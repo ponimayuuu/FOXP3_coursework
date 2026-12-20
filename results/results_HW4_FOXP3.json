@@ -1,0 +1,210 @@
+{
+  "entry": "AF-Q9BZS1-F1",
+  "model_version": 6,
+  "model_created": "2025-08-01T00:00:00Z",
+  "length": 431,
+  "pdb_bfactor_vs_json_max_abs_diff": 0.0,
+  "api_globalMetricValue": 56.72,
+  "api_fractions": {
+    "fractionPlddtVeryHigh": 0.155,
+    "fractionPlddtConfident": 0.202,
+    "fractionPlddtLow": 0.072,
+    "fractionPlddtVeryLow": 0.571
+  },
+  "task1": {
+    "mean": 56.73329466357309,
+    "median": 44.47,
+    "sd": 23.797791724872567,
+    "bands": {
+      "very_high (>90)": 0.1554524361948956,
+      "confident (70-90)": 0.20185614849187936,
+      "low (50-70)": 0.07192575406032482,
+      "very_low (<50)": 0.5707656612529002
+    },
+    "longest_run_below_50": null,
+    "runs_below_50_len>=10": [
+      [
+        10,
+        40
+      ],
+      [
+        42,
+        189
+      ],
+      [
+        265,
+        276
+      ],
+      [
+        280,
+        323
+      ]
+    ]
+  },
+  "task2_domains": [
+    {
+      "name": "N-terminal repressor region",
+      "start": 1,
+      "end": 196,
+      "n": 196,
+      "mean": 38.66051020408163,
+      "median": 36.295,
+      "min": 25.78,
+      "max": 77.56,
+      "bands": {
+        "very_high (>90)": 0.0,
+        "confident (70-90)": 0.025510204081632654,
+        "low (50-70)": 0.05102040816326531,
+        "very_low (<50)": 0.923469387755102
+      }
+    },
+    {
+      "name": "C2H2 zinc finger (IPR013087)",
+      "start": 199,
+      "end": 222,
+      "n": 24,
+      "mean": 79.47125,
+      "median": 80.13,
+      "min": 74.81,
+      "max": 84.19,
+      "bands": {
+        "very_high (>90)": 0.0,
+        "confident (70-90)": 1.0,
+        "low (50-70)": 0.0,
+        "very_low (<50)": 0.0
+      }
+    },
+    {
+      "name": "Leucine zipper (PS52079)",
+      "start": 223,
+      "end": 263,
+      "n": 41,
+      "mean": 83.57634146341464,
+      "median": 83.75,
+      "min": 63.38,
+      "max": 93.38,
+      "bands": {
+        "very_high (>90)": 0.21951219512195122,
+        "confident (70-90)": 0.7560975609756098,
+        "low (50-70)": 0.024390243902439025,
+        "very_low (<50)": 0.0
+      }
+    },
+    {
+      "name": "ZF-LZ linker to forkhead",
+      "start": 264,
+      "end": 334,
+      "n": 71,
+      "mean": 44.19436619718309,
+      "median": 42.69,
+      "min": 30.58,
+      "max": 70.75,
+      "bands": {
+        "very_high (>90)": 0.0,
+        "confident (70-90)": 0.014084507042253521,
+        "low (50-70)": 0.18309859154929578,
+        "very_low (<50)": 0.8028169014084507
+      }
+    },
+    {
+      "name": "Forkhead domain (IPR001766)",
+      "start": 335,
+      "end": 423,
+      "n": 89,
+      "mean": 87.70988764044944,
+      "median": 92.38,
+      "min": 41.22,
+      "max": 97.25,
+      "bands": {
+        "very_high (>90)": 0.651685393258427,
+        "confident (70-90)": 0.25842696629213485,
+        "low (50-70)": 0.033707865168539325,
+        "very_low (<50)": 0.056179775280898875
+      }
+    },
+    {
+      "name": "C-terminal tail",
+      "start": 424,
+      "end": 431,
+      "n": 8,
+      "mean": 55.24875,
+      "median": 55.42,
+      "min": 34.09,
+      "max": 73.19,
+      "bands": {
+        "very_high (>90)": 0.0,
+        "confident (70-90)": 0.125,
+        "low (50-70)": 0.5,
+        "very_low (<50)": 0.375
+      }
+    }
+  ],
+  "variants": [
+    {
+      "hgvs_c": "c.1150G>A",
+      "protein": "A384T",
+      "clinvar": "VCV000011410",
+      "position": 384,
+      "plddt": 95.38,
+      "plddt_window_pm5_mean": 95.16181818181818,
+      "am_score": 0.9921,
+      "am_class": "LPath",
+      "clingen_bin": "PP3_Strong",
+      "am_site_mean_19": 0.9851315789473682,
+      "am_site_n_likely_pathogenic": 19
+    }
+  ],
+  "am_by_domain": [
+    {
+      "name": "N-terminal repressor region",
+      "mean_am": 0.2505593716433942,
+      "frac_likely_pathogenic": 0.08324382384532761
+    },
+    {
+      "name": "C2H2 zinc finger (IPR013087)",
+      "mean_am": 0.5534953947368421,
+      "frac_likely_pathogenic": 0.4824561403508772
+    },
+    {
+      "name": "Leucine zipper (PS52079)",
+      "mean_am": 0.6005201540436457,
+      "frac_likely_pathogenic": 0.5545571245186136
+    },
+    {
+      "name": "ZF-LZ linker to forkhead",
+      "mean_am": 0.3205360266864344,
+      "frac_likely_pathogenic": 0.19199406968124536
+    },
+    {
+      "name": "Forkhead domain (IPR001766)",
+      "mean_am": 0.8441777054997043,
+      "frac_likely_pathogenic": 0.84387936132466
+    },
+    {
+      "name": "C-terminal tail",
+      "mean_am": 0.17913421052631578,
+      "frac_likely_pathogenic": 0.0
+    }
+  ],
+  "task3_pae": {
+    "within_A": 6.862011834319526,
+    "within_B": 4.925766948617599,
+    "A_aligned_err_at_B": 26.535004321521175,
+    "B_aligned_err_at_A": 25.680034572169404,
+    "within_ZF": 3.8333333333333335,
+    "within_LZ": 4.51279000594884,
+    "ZF_vs_LZ_sym": 9.755081300813007,
+    "within_Nterm": 25.726806538942107,
+    "Nterm_vs_FKH_sym": 29.295947030497594,
+    "pae_ceiling": 31.75,
+    "pae_matrix_max": 32.0,
+    "pae_matrix_min": 0.0,
+    "between_sym": 26.107519446845288,
+    "between_frac_below_10A": 0.0,
+    "between_frac_above_25A": 0.6420051858254106,
+    "between_min": 14.0,
+    "between_median": 27.0,
+    "within_FKH_core_plddt70": 3.1249809480262156,
+    "FKH_core_n": 81
+  }
+}

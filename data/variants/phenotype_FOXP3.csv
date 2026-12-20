@@ -1,0 +1,24 @@
+row,variant,residue,zygosity,source,enteropathy,T1D,dermatitis,nephropathy,other
+1,p.(Thr108Met),108,hemizygous,Consonni 2021 T1 pt11,P,NR,NR,NR,EXCLUDED variant (ClinVar VUS/Likely benign); arthritis; pleuritis; pericarditis
+2,p.(Arg114Trp),114,hemizygous,Consonni 2021 T1 pt12,A,P,P,NR,EXCLUDED variant (ClinVar Benign/VUS)
+3,p.(Cys232Gly),232,hemizygous,Consonni 2021 T2 group (7 pts),P,P,P,NR,hypogammaglobulinaemia; infections; AIHA; arthritis
+4,p.(Leu242Pro),242,hemizygous,Consonni 2021 T2 group (2 pts),NA,P,P,P,AIHA; enteropathy variable between patients -> NA
+5,p.(Lys250del),250,hemizygous,Consonni 2021 T2 group (4 pts),P,P,P,P,MCN; gastritis; hepatitis; AIHA; ITP
+6,p.(Glu251del),251,hemizygous,Consonni 2021 T3 group (4 pts),P,P,P,P,late enteropathy; AIHA; ITP; neutropenia; hypothyroidism
+7,p.(Phe324Leu),324,hemizygous,Consonni 2021 T1 pt14,P,NR,P,P,
+8,p.(Phe324Leu),324,hemizygous,Consonni 2021 T1 pt15,A,NR,NR,NR,sibling of pt14; reported healthy
+9,p.(Lys332Glu),332,hemizygous,Consonni 2021 T1 pt16,P,P,P,NR,lung involvement; FTT
+10,p.(Arg347His),347,hemizygous,Consonni 2021 T1 pt17,A,P,NR,NR,
+11,p.(Arg347His),347,hemizygous,Consonni 2021 T1 pt18,A,P,P,NR,FTT
+12,p.(Arg347His),347,hemizygous,Consonni 2021 T1 pt19,P,P,P,NR,mild enteropathy; hepatitis; ITP
+13,p.(Arg347His),347,hemizygous,Consonni 2021 T1 pt20,P,P,P,NR,atrophic gastritis
+14,p.(Arg347His),347,hemizygous,Consonni 2021 T1 pt21,P,NR,P,NR,
+15,p.(Arg347His),347,hemizygous,Consonni 2021 T1 pt22,A,P,NR,NR,haemorrhagic gastritis; hypogammaglobulinaemia
+16,p.(Arg347His),347,hemizygous,Consonni 2021 T1 pt23,P,P,P,NR,hepatitis
+17,p.(Met370Ile),370,hemizygous,Consonni 2021 T3 group (2 pts),P,NR,P,P,AIHA; ITP; neutropenia; AIH
+18,p.(Ala384Thr),384,hemizygous,Consonni 2021 T2 group (3 pts),NA,NR,P,NR,mild enteropathy in some; alopecia; enteropathy variable -> NA
+19,p.(Lys393Met),393,hemizygous,Consonni 2021 T1 pt28,P,P,P,NR,mild enteropathy; infections
+20,p.(Arg397Gln),397,hemizygous,Consonni 2021 T2 group (3 pts),P,P,P,NR,AIHA; food allergy
+21,p.(Val408Met),408,hemizygous,Consonni 2021 T1 pt29,A,P,NR,P,minimal-change nephropathy; TIA
+22,p.(Val408Met),408,hemizygous,Consonni 2021 T1 pt30,P,P,NR,NR,late mild enteropathy; hypothyroidism
+23,p.(Val408Met),408,hemizygous,Consonni 2021 T1 pt31,P,P,NR,NR,late mild enteropathy; hypothyroidism

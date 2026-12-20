@@ -1,0 +1,18 @@
+variant,hgvs_c,residue,class,clinvar,clinvar_status,literature,admitted,reason
+p.(Thr108Met),c.323C>T,108,missense,VCV001634973,Conflicting: VUS (1) + Likely benign (1); 1 star; last evaluated 2026-01-20,Consonni 2021 Table 1 pt 11 (ref 13: De Benedetti 2006 PMID:16630773),no,ClinVar conflicting: VUS + Likely benign
+p.(Arg114Trp),c.340C>T,114,missense,VCV000435256,Conflicting: VUS (1) + Benign (2) + Likely benign (1); 1 star; last evaluated 2026-06-01,Consonni 2021 Table 1 pt 12,no,ClinVar conflicting: VUS + Benign + Likely benign
+p.(Gln70His),c.210G>T,70,missense at last base of exon 2,,,Consonni 2021 Table 1 pt 9,no,last exonic base next to c.210+1 donor: probably a splice variant
+p.(Cys232Gly),c.694T>G,232,missense,VCV000578790,Pathogenic (1); 1 star; last evaluated 2021-03-22,Consonni 2021 Tables 2-3 (7 pts; refs 18 51),yes,
+p.(Leu242Pro),c.725T>C,242,missense,VCV004950718,Likely pathogenic (1); 1 star; last evaluated 2022-07-06,Consonni 2021 Table 2 (2 pts; refs 9 24; ref 9 = Gambineri 2008 PMID:18951619),yes,
+p.(Lys250del),c.748_750del,250,in-frame deletion,VCV000499890,P (2) + LP (1); 2 stars; 3 of 4 submissions counted; last evaluated 2021-08-14,Consonni 2021 Table 2 (4 pts; refs 11 38 45; ref 11 = Luo 2018 PMID:29907148),yes,
+p.(Glu251del),c.751_753del,251,in-frame deletion,VCV000011413,Pathogenic (3); 2 stars; last evaluated 2024-05-01,Consonni 2021 Table 3 (4 pts; refs 19 29 54),yes,
+p.(Phe324Leu),c.970T>C,324,missense,VCV000011416,Conflicting: Likely pathogenic (1) + VUS (1); 1 star; last evaluated 2024-01-24,Consonni 2021 Table 1 pts 14-15 (ref 48),yes,
+p.(Lys332Glu),c.994A>G,332,missense,not in ClinVar,search returned 0 variants,Consonni 2021 Table 1 pt 16 (ref 24),yes,
+p.(Arg347His),c.1040G>A,347,missense,VCV000647073,Pathogenic (3) + Likely risk allele (1); 2 stars; last evaluated 2023-04-01,Consonni 2021 Table 1 pts 17-23 (refs 12 25 28 33 34 49),yes,
+p.(Met370Ile),c.1110G>A,370,missense,VCV002675750,Pathogenic (1); 1 star; last evaluated 2023-05-24,Consonni 2021 Table 3 (2 pts; refs 24 56),yes,
+p.(Ala384Thr),c.1150G>A,384,missense,VCV000011410,Pathogenic (1) + Likely pathogenic (1); 2 stars; last evaluated 2024-07-11,Consonni 2021 Table 2 (3 pts; refs 24 26),yes,
+p.(Lys393Met),c.1178A>T,393,missense,not in ClinVar,search returned 0 variants,Consonni 2021 Table 1 pt 28 (ref 25),yes,
+p.(Arg397Gln),c.1190G>A,397,missense,VCV000379222,Pathogenic (7) + Likely pathogenic (1); 2 stars; last evaluated 2025-03-03,Consonni 2021 Table 2 (3 pts; refs 10 31 44; ref 10 = Ge 2017 PMID:29312905),yes,
+p.(Val408Met),c.1222G>A,408,missense,VCV000435255,Pathogenic (2) + Likely pathogenic (3); 2 stars; last evaluated 2026-09-07,Consonni 2021 Table 1 pts 29-31 (ref 50),yes,
+p.(Pro354Glnfs*36),c.1061del,354,frameshift,,,Consonni 2021 Table 1 pt 27,no,frameshift: outside the admitted classes
+c.1044+5G>A,c.1044+5G>A,,splice,,,Consonni 2021 Table 1 pts 24-26,no,splice: no residue position

@@ -1,0 +1,45 @@
+FOXP3 Q9BZS1: 431 residues, PAE (431, 431), max 32 A, asymmetry max |PAE-PAE.T| = 18.0 A
+t = 3 A: SD1 ZF-LZ 235-257 (23 packed, pLDDT 86.6); SD2 forkhead 340-413 (56 packed, pLDDT 93.6)
+t = 5 A: SD1 ZF-LZ 198-261 (39 packed, pLDDT 85.2); SD2 forkhead 330-414 (80 packed, pLDDT 91.0)
+t = 8 A: SD1 ZF-LZ 192-261 (69 packed, pLDDT 82.0); SD2 forkhead 328-415 (88 packed, pLDDT 89.3)
+
+Pairwise PAE between annotated units (max of both directions):
+  ZF x LZ                mean  11.6  median  11.0  frac<5A 0.02
+  ZF x ZF                mean   4.4  median   5.0  frac<5A 0.47
+  LZ x LZ                mean   5.7  median   3.0  frac<5A 0.61
+  FKH x FKH              mean   6.2  median   4.0  frac<5A 0.60
+  ZF-LZ x FKH            mean  27.1  median  28.0  frac<5A 0.00
+  FKH x C-tail 415-431   mean  22.1  median  25.0  frac<5A 0.01
+
+Function layer (HW5 AF3 contact_probs > 0.5): [383, 384, 386, 387, 390]
+
+Variant layer:
+  p.(Thr108Met)         108  no block      -                    pLDDT  33.5  partners<5A   5  DNA cp 0.0   EXCLUDED: ClinVar conflicting: VUS + Likely benign
+  p.(Arg114Trp)         114  no block      -                    pLDDT  34.9  partners<5A   4  DNA cp 0.0   EXCLUDED: ClinVar conflicting: VUS + Benign + Likely benign
+  p.(Gln70His)           70  no block      -                    pLDDT  32.1  partners<5A   5  DNA cp 0.0   EXCLUDED: last exonic base next to c.210+1 donor: probably a splice variant
+  p.(Cys232Gly)         232  SD1 ZF-LZ     packed               pLDDT  81.2  partners<5A  34  DNA cp 0.0
+  p.(Leu242Pro)         242  SD1 ZF-LZ     packed               pLDDT  81.3  partners<5A  31  DNA cp 0.0
+  p.(Lys250del)         250  SD1 ZF-LZ     packed               pLDDT  92.9  partners<5A  32  DNA cp 0.0
+  p.(Glu251del)         251  SD1 ZF-LZ     packed               pLDDT  91.4  partners<5A  31  DNA cp 0.0
+  p.(Phe324Leu)         324  no block      -                    pLDDT  52.1  partners<5A   5  DNA cp 0.0
+  p.(Lys332Glu)         332  SD2 forkhead  packed               pLDDT  68.8  partners<5A  19  DNA cp 0.0
+  p.(Arg347His)         347  SD2 forkhead  packed               pLDDT  93.9  partners<5A  69  DNA cp 0.0
+  p.(Met370Ile)         370  SD2 forkhead  packed               pLDDT  85.6  partners<5A  72  DNA cp 0.0
+  p.(Ala384Thr)         384  SD2 forkhead  packed               pLDDT  95.4  partners<5A  67  DNA cp 0.9
+  p.(Lys393Met)         393  SD2 forkhead  packed               pLDDT  92.3  partners<5A  61  DNA cp 0.0
+  p.(Arg397Gln)         397  SD2 forkhead  packed               pLDDT  95.9  partners<5A  70  DNA cp 0.0
+  p.(Val408Met)         408  SD2 forkhead  packed               pLDDT  94.9  partners<5A  64  DNA cp 0.0
+  p.(Pro354Glnfs*36)    354  SD2 forkhead  packed               pLDDT  91.1  partners<5A  50  DNA cp 0.0   EXCLUDED: frameshift: outside the admitted classes
+  c.1044+5G>A          excluded: splice: no residue position
+
+12 admitted positions (2.8 % of chain) are within PAE < 5 A of 134 residues (31.1 % of chain)
+  SD1 ZF-LZ      4 admitted positions over  64 residues (15 % of chain)
+  SD2 forkhead   7 admitted positions over  85 residues (20 % of chain)
+  no block       1 admitted positions over 282 residues (65 % of chain)
+
+Phenotype layer (P present / A examined and absent / NR not reported / NA conflicting):
+  enteropathy (HP:0002028): SD1 ZF-LZ: P=3 NA=1; no block: P=1 A=1; SD2 forkhead: P=10 A=4 NA=1
+  T1D (HP:0100651): SD1 ZF-LZ: P=4; no block: NR=2; SD2 forkhead: P=12 NR=3
+  dermatitis (HP:0000964): SD1 ZF-LZ: P=4; no block: P=1 NR=1; SD2 forkhead: P=10 NR=5
+  nephropathy (HP:0000112): SD1 ZF-LZ: P=3 NR=1; no block: P=1 NR=1; SD2 forkhead: P=2 NR=13
+  'examined and absent' rows for enteropathy: [('p.(Phe324Leu)', 'Consonni 2021 T1 pt15'), ('p.(Arg347His)', 'Consonni 2021 T1 pt17'), ('p.(Arg347His)', 'Consonni 2021 T1 pt18'), ('p.(Arg347His)', 'Consonni 2021 T1 pt22'), ('p.(Val408Met)', 'Consonni 2021 T1 pt29')]

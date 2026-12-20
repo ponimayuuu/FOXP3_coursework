@@ -1,0 +1,142 @@
+{
+ "accessed_utc": "2026-12-20T15:49Z",
+ "variant": "NM_014009.4:c.1150G>A p.(Ala384Thr); GRCh38 chrX:49251480 C>T (minus-strand gene); rs122467170",
+ "ensembl_vep": {
+  "release": 116,
+  "consequence": "missense_variant",
+  "codons": "Gcc/Acc",
+  "NM_014009.4": {
+   "cds": 1150,
+   "cdna": 1222,
+   "protein": 384,
+   "SIFT": "deleterious (0)",
+   "PolyPhen2": "possibly_damaging (0.695)",
+   "AlphaMissense": "0.9921 likely_pathogenic",
+   "SpliceAI": "all deltas 0"
+  },
+  "NM_001114377.2 (delta-exon2 isoform)": {
+   "protein": 349,
+   "PolyPhen2": "benign (0.445)"
+  },
+  "colocated": "UniProt VAR_011332; OMIM 300292.0004; PubMed 11137992, 10706361, 11137993"
+ },
+ "clinvar": {
+  "accession": "VCV000011410.12",
+  "classification": "Pathogenic/Likely pathogenic",
+  "review": "criteria provided, multiple submitters, no conflicts (2 stars)",
+  "last_evaluated": "2024-07-11",
+  "condition": "IPEX, OMIM 304790, MONDO:0010580"
+ },
+ "gnomad_constraint_FOXP3": {
+  "gene": "ENSG00000049768",
+  "pLI": 0.9998,
+  "obs_lof": 5,
+  "exp_lof": 31.16,
+  "oe_lof": 0.16,
+  "oe_lof_90CI": [
+   0.084,
+   0.337
+  ],
+  "lof_z": 3.98,
+  "obs_mis": 251,
+  "exp_mis": 363.0,
+  "oe_mis": 0.691,
+  "oe_mis_90CI": [
+   0.624,
+   0.768
+  ],
+  "mis_z": 2.51,
+  "note": "gnomAD GraphQL API default dataset (check exact version on the gene page: v4.1 expected)"
+ },
+ "gnomad_variant": "X-49251480-C-T not found in gnomAD r4 (absent from population)",
+ "hpa": {
+  "blood_cell_specificity": "Immune cell enriched, T-reg 52.0 nTPM (specificity score 11)",
+  "blood_lineage": "Lineage enriched, T-cells 52.0 nTPM",
+  "tissue": "Tissue enhanced: lymphoid tissue 6.6 nTPM, epididymis 4.9",
+  "single_cell": "Cell type enhanced: T-cells 8.8 nCPM",
+  "subcellular": "Nucleoplasm (main), cytosol",
+  "tissue_cell_type_enrichment": "Thyroid gland - T-cells",
+  "blood_cluster": "Cluster 9: T-regs",
+  "note": "proteinatlas.org/ENSG00000049768-FOXP3/immune+cell, accessed 2026-12-20",
+  "version": "HPA v26.0 (released 2026-11-11, Ensembl 109)"
+ },
+ "gtex_v8_median_TPM": {
+  "Spleen": 2.7,
+  "Testis": 2.84,
+  "Whole_Blood": 2.01,
+  "Skin_Sun_Exposed": 1.94,
+  "Skin_Not_Sun_Exposed": 1.87,
+  "Small_Intestine_Terminal_Ileum": 1.61,
+  "Esophagus_Mucosa": 1.18,
+  "Lung": 0.85,
+  "Colon_Transverse": 0.47,
+  "Pancreas": 0.085,
+  "Heart_LV": 0.042,
+  "Muscle_Skeletal": 0.044,
+  "gencode": "ENSG00000049768.14 (GENCODE v26)"
+ },
+ "hpo_OMIM_304790": {
+  "source": "ontology.jax.org/api/network/annotation/OMIM:304790",
+  "key_terms": {
+   "HP:0002028 Chronic diarrhea": "28/28",
+   "HP:0011473 Villous atrophy": "40/88",
+   "HP:0100651 Type I diabetes mellitus": "43/88",
+   "HP:0000964 Eczematoid dermatitis": "97/116",
+   "HP:0003212 Increased circulating IgE": "102/111",
+   "HP:0001596 Alopecia": "10/88",
+   "HP:0500093 Food allergy": "42/116",
+   "HP:0001508 Failure to thrive": "66/88",
+   "HP:6000473 Decreased FOXP3-expressing T cell count": "annotated",
+   "HP:0001419 X-linked recessive inheritance": "MOI",
+   "HP:0003593 Infantile onset": "onset"
+  }
+ },
+ "pdb": {
+  "7TDX": "FOXP3-DNA, X-ray 3.1 A, released 2022-08-10 (Leng 2022, head-to-head dimer)",
+  "7TDW": "FOXP3-DNA, X-ray 4.0 A",
+  "8SRP": "FOXP3 ladder on TTTG repeats, cryo-EM 3.7 A (Zhang 2023)",
+  "3QRF": "domain-swapped FOXP3 dimer-NFAT-DNA, X-ray 2.8 A (Bandukwala 2011)"
+ },
+ "computed_7TDX": {
+  "chainA_span": "322-411",
+  "Ala384_CB_min_dist_to_DNA": "4.62 A to C4 DT OP2 (backbone phosphate)",
+  "residues_within_4A_of_DNA": "R337 F340 T341 Y342 L360 Y364 T380 N383 R386 H387 S390 R397 E399 A404 W406"
+ },
+ "computed_AF3_HW5_model0": {
+  "Ala384_CB_min_dist_to_DNA": "4.52 A to B7 (T) C7",
+  "contact_probs_A384": 0.9,
+  "pLDDT_A384": 98.9
+ },
+ "hpa_blood_cell_nTPM_HPA_dataset": {
+  "Basophil": 0.0,
+  "Eosinophil": 0.0,
+  "Neutrophil": 0.0,
+  "Classical monocyte": 0.0,
+  "Non-classical monocyte": 0.0,
+  "Intermediate monocyte": 0.1,
+  "T-reg": 52.0,
+  "GdT-cell": 0.0,
+  "MAIT T-cell": 0.2,
+  "Memory CD4 T-cell": 4.6,
+  "Naive CD4 T-cell": 0.9,
+  "Memory CD8 T-cell": 0.2,
+  "Naive CD8 T-cell": 0.0,
+  "Memory B-cell": 0.0,
+  "Naive B-cell": 0.0,
+  "Plasmacytoid DC": 0.0,
+  "Myeloid DC": 0.0,
+  "NK-cell": 0.0,
+  "Total PBMC": 1.5
+ },
+ "hpa_blood_cell_TPM_Schmiedel_dataset": {
+  "Memory T-reg": 542.5,
+  "Naive T-reg": 278.3,
+  "Naive CD4 T-cell activated": 28.4,
+  "Memory CD4 T-cell Th17": 13.0,
+  "Memory CD4 T-cell Th2": 11.0,
+  "Naive CD4 T-cell": 7.9,
+  "Naive B-cell": 1.1,
+  "Classical monocyte": 1.0,
+  "NK-cell": 0.9
+ }
+}

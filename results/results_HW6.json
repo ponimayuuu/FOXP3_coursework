@@ -1,0 +1,341 @@
+{
+ "subdomains": {
+  "3": [
+   {
+    "start": 235,
+    "end": 257,
+    "n_packed": 23,
+    "name": "SD1 ZF-LZ",
+    "mean_plddt_packed": 86.59478260869564
+   },
+   {
+    "start": 340,
+    "end": 413,
+    "n_packed": 56,
+    "name": "SD2 forkhead",
+    "mean_plddt_packed": 93.62339285714286
+   }
+  ],
+  "5": [
+   {
+    "start": 198,
+    "end": 261,
+    "n_packed": 39,
+    "name": "SD1 ZF-LZ",
+    "mean_plddt_packed": 85.23717948717949
+   },
+   {
+    "start": 330,
+    "end": 414,
+    "n_packed": 80,
+    "name": "SD2 forkhead",
+    "mean_plddt_packed": 90.965
+   }
+  ],
+  "8": [
+   {
+    "start": 192,
+    "end": 261,
+    "n_packed": 69,
+    "name": "SD1 ZF-LZ",
+    "mean_plddt_packed": 81.97173913043477
+   },
+   {
+    "start": 328,
+    "end": 415,
+    "n_packed": 88,
+    "name": "SD2 forkhead",
+    "mean_plddt_packed": 89.34284090909091
+   }
+  ]
+ },
+ "pair_pae": {
+  "ZF x LZ": {
+   "mean": 11.601626016260163,
+   "median": 11.0,
+   "frac_below_5": 0.023373983739837397
+  },
+  "ZF x ZF": {
+   "mean": 4.361111111111111,
+   "median": 5.0,
+   "frac_below_5": 0.4722222222222222
+  },
+  "LZ x LZ": {
+   "mean": 5.669244497323022,
+   "median": 3.0,
+   "frac_below_5": 0.6085663295657346
+  },
+  "FKH x FKH": {
+   "mean": 6.172452973109456,
+   "median": 4.0,
+   "frac_below_5": 0.5952531246054791
+  },
+  "ZF-LZ x FKH": {
+   "mean": 27.13189282627485,
+   "median": 28.0,
+   "frac_below_5": 0.0
+  },
+  "FKH x C-tail 415-431": {
+   "mean": 22.063235294117646,
+   "median": 25.0,
+   "frac_below_5": 0.007352941176470588
+  }
+ },
+ "dna_site": [
+  383,
+  384,
+  386,
+  387,
+  390
+ ],
+ "variants": [
+  {
+   "variant": "p.(Thr108Met)",
+   "residue": 108,
+   "block": "no block",
+   "how": "-",
+   "plddt": 33.53,
+   "coupled_residues": 5,
+   "admitted": "no",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Arg114Trp)",
+   "residue": 114,
+   "block": "no block",
+   "how": "-",
+   "plddt": 34.94,
+   "coupled_residues": 4,
+   "admitted": "no",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Gln70His)",
+   "residue": 70,
+   "block": "no block",
+   "how": "-",
+   "plddt": 32.06,
+   "coupled_residues": 5,
+   "admitted": "no",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Cys232Gly)",
+   "residue": 232,
+   "block": "SD1 ZF-LZ",
+   "how": "packed",
+   "plddt": 81.19,
+   "coupled_residues": 34,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Leu242Pro)",
+   "residue": 242,
+   "block": "SD1 ZF-LZ",
+   "how": "packed",
+   "plddt": 81.31,
+   "coupled_residues": 31,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Lys250del)",
+   "residue": 250,
+   "block": "SD1 ZF-LZ",
+   "how": "packed",
+   "plddt": 92.88,
+   "coupled_residues": 32,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Glu251del)",
+   "residue": 251,
+   "block": "SD1 ZF-LZ",
+   "how": "packed",
+   "plddt": 91.38,
+   "coupled_residues": 31,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Phe324Leu)",
+   "residue": 324,
+   "block": "no block",
+   "how": "-",
+   "plddt": 52.09,
+   "coupled_residues": 5,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Lys332Glu)",
+   "residue": 332,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 68.75,
+   "coupled_residues": 19,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Arg347His)",
+   "residue": 347,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 93.88,
+   "coupled_residues": 69,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Met370Ile)",
+   "residue": 370,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 85.62,
+   "coupled_residues": 72,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Ala384Thr)",
+   "residue": 384,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 95.38,
+   "coupled_residues": 67,
+   "admitted": "yes",
+   "dna_cp": 0.9
+  },
+  {
+   "variant": "p.(Lys393Met)",
+   "residue": 393,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 92.31,
+   "coupled_residues": 61,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Arg397Gln)",
+   "residue": 397,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 95.88,
+   "coupled_residues": 70,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Val408Met)",
+   "residue": 408,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 94.88,
+   "coupled_residues": 64,
+   "admitted": "yes",
+   "dna_cp": 0.0
+  },
+  {
+   "variant": "p.(Pro354Glnfs*36)",
+   "residue": 354,
+   "block": "SD2 forkhead",
+   "how": "packed",
+   "plddt": 91.06,
+   "coupled_residues": 50,
+   "admitted": "no",
+   "dna_cp": 0.0
+  }
+ ],
+ "coupled_fraction": 0.3109048723897912,
+ "per_block": {
+  "SD1 ZF-LZ": 4,
+  "SD2 forkhead": 7,
+  "no block": 1
+ },
+ "phenotype_summary": {
+  "enteropathy": {
+   "SD1 ZF-LZ": {
+    "P": 3,
+    "A": 0,
+    "NR": 0,
+    "NA": 1
+   },
+   "no block": {
+    "P": 1,
+    "A": 1,
+    "NR": 0,
+    "NA": 0
+   },
+   "SD2 forkhead": {
+    "P": 10,
+    "A": 4,
+    "NR": 0,
+    "NA": 1
+   }
+  },
+  "T1D": {
+   "SD1 ZF-LZ": {
+    "P": 4,
+    "A": 0,
+    "NR": 0,
+    "NA": 0
+   },
+   "no block": {
+    "P": 0,
+    "A": 0,
+    "NR": 2,
+    "NA": 0
+   },
+   "SD2 forkhead": {
+    "P": 12,
+    "A": 0,
+    "NR": 3,
+    "NA": 0
+   }
+  },
+  "dermatitis": {
+   "SD1 ZF-LZ": {
+    "P": 4,
+    "A": 0,
+    "NR": 0,
+    "NA": 0
+   },
+   "no block": {
+    "P": 1,
+    "A": 0,
+    "NR": 1,
+    "NA": 0
+   },
+   "SD2 forkhead": {
+    "P": 10,
+    "A": 0,
+    "NR": 5,
+    "NA": 0
+   }
+  },
+  "nephropathy": {
+   "SD1 ZF-LZ": {
+    "P": 3,
+    "A": 0,
+    "NR": 1,
+    "NA": 0
+   },
+   "no block": {
+    "P": 1,
+    "A": 0,
+    "NR": 1,
+    "NA": 0
+   },
+   "SD2 forkhead": {
+    "P": 2,
+    "A": 0,
+    "NR": 13,
+    "NA": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "gene": "FOXP3",
+ "geometry": {
+  "transcript": "ENST00000376207",
+  "n_exons": 12,
+  "cdna_len": 2264,
+  "cds_len": 1296,
+  "protein_len": 431,
+  "utr5": 72,
+  "utr3": 896,
+  "exon_lens": [
+   50,
+   232,
+   105,
+   139,
+   88,
+   105,
+   88,
+   81,
+   151,
+   77,
+   102,
+   1046
+  ],
+  "exon_bounds_c": [
+   [
+    1,
+    -71,
+    -22
+   ],
+   [
+    2,
+    -21,
+    210
+   ],
+   [
+    3,
+    211,
+    315
+   ],
+   [
+    4,
+    316,
+    454
+   ],
+   [
+    5,
+    455,
+    542
+   ],
+   [
+    6,
+    543,
+    647
+   ],
+   [
+    7,
+    648,
+    735
+   ],
+   [
+    8,
+    736,
+    816
+   ],
+   [
+    9,
+    817,
+    967
+   ],
+   [
+    10,
+    968,
+    1044
+   ],
+   [
+    11,
+    1045,
+    1146
+   ],
+   [
+    12,
+    1147,
+    2192
+   ]
+  ],
+  "last_exon_coding": 150,
+  "last_junction_c": 1146,
+  "nmd_boundary_c": 1096,
+  "pct_nmd_competent": 84.6
+ },
+ "variants": [
+  {
+   "variant": {
+    "hgvs_c": "c.142C>T",
+    "hgvs_p": "p.(Arg48Ter)",
+    "record_form": "substitution",
+    "cds_position": 142,
+    "codon": 48,
+    "residue": 48,
+    "variant_class": "nonsense",
+    "exon": 2
+   },
+   "nmd": {
+    "applies": true,
+    "verdict": "NMD-COMPETENT -- the transcript is degraded",
+    "reasoning": "The variant is at c.142, which is 954 nt upstream of the boundary c.1096 (itself 50 nt before the last junction at c.1146). Junction complexes remain downstream of the stop, so the transcript is degraded and this allele makes essentially no protein.",
+    "position_pct_of_cds": 11.0,
+    "protein_removed_pct": 88.9
+   }
+  },
+  {
+   "variant": {
+    "hgvs_c": "c.1110G>A",
+    "hgvs_p": "p.(Met370Ile)",
+    "record_form": "substitution",
+    "cds_position": 1110,
+    "codon": 370,
+    "residue": 370,
+    "variant_class": "missense",
+    "exon": 11
+   },
+   "nmd": {
+    "applies": false,
+    "verdict": "not applicable -- no premature stop codon",
+    "reasoning": "NMD is a question about premature termination. This variant class does not create one, so the protein-level question is about the residue, not the transcript."
+   }
+  },
+  {
+   "variant": {
+    "hgvs_c": "c.1150G>A",
+    "hgvs_p": "p.(Ala384Thr)",
+    "record_form": "substitution",
+    "cds_position": 1150,
+    "codon": 384,
+    "residue": 384,
+    "variant_class": "missense",
+    "exon": 12
+   },
+   "nmd": {
+    "applies": false,
+    "verdict": "not applicable -- no premature stop codon",
+    "reasoning": "NMD is a question about premature termination. This variant class does not create one, so the protein-level question is about the residue, not the transcript."
+   }
+  },
+  {
+   "variant": {
+    "hgvs_c": "c.1234del",
+    "hgvs_p": "p.(Glu412fs)",
+    "record_form": "deletion",
+    "cds_position": 1234,
+    "codon": 412,
+    "residue": 412,
+    "variant_class": "frameshift (deletion)",
+    "bases_changed": 1,
+    "exon": 12
+   },
+   "nmd": {
+    "applies": true,
+    "verdict": "ESCAPES NMD -- the stop falls in the last exon",
+    "reasoning": "The last exon-exon junction is at c.1146; the variant is at c.1234, downstream of it. No junction complexes remain after the stop, so a truncated protein IS made. Consider a dominant-negative mechanism, and downgrade PVS1.",
+    "position_pct_of_cds": 95.2,
+    "protein_removed_pct": 4.4
+   }
+  }
+ ],
+ "hpo": [
+  {
+   "id": "HP:0002028",
+   "label": "Chronic diarrhea",
+   "parents": [
+    [
+     "HP:0002014",
+     "Diarrhea"
+    ]
+   ],
+   "definition": "The presence of chronic diarrhea, which is usually taken to mean diarrhea that has persisted for over 4 weeks."
+  },
+  {
+   "id": "HP:0011473",
+   "label": "Villous atrophy",
+   "parents": [
+    [
+     "HP:0011472",
+     "Abnormal small intestinal villus morphology"
+    ]
+   ],
+   "definition": "The enteric villi are atrophic or absent."
+  },
+  {
+   "id": "HP:0100651",
+   "label": "Type I diabetes mellitus",
+   "parents": [
+    [
+     "HP:0000819",
+     "Diabetes mellitus"
+    ]
+   ],
+   "definition": "The onset of type 1 diabetes is typically during adolescence, but it can develop at any age."
+  },
+  {
+   "id": "HP:0000964",
+   "label": "Eczematoid dermatitis",
+   "parents": [
+    [
+     "HP:0011123",
+     "Inflammatory abnormality of the skin"
+    ]
+   ],
+   "definition": "The term eczema is broadly applied to a range of persistent skin conditions and can be related to a number of underlying conditions. Manifestations of eczema can include dryness and recurring skin rashes with redness, skin edema, itching and dryness, crusting, flaking, blistering, cracking, oozing, or bleeding. Eczema has several forms including atopic dermatitis, contact dermatitis, dyshidrotic eczema, nummular eczema, seborrheic dermatitis, and stasis dermatitis."
+  },
+  {
+   "id": "HP:0003212",
+   "label": "Increased circulating IgE concentration",
+   "parents": [
+    [
+     "HP:0010702",
+     "Increased circulating immunoglobulin concentration"
+    ],
+    [
+     "HP:0410241",
+     "Abnormal circulating IgE concentration"
+    ]
+   ],
+   "definition": "An abnormally increased overall level of immunoglobulin E in blood."
+  },
+  {
+   "id": "HP:6000473",
+   "label": "Decreased FOXP3-expressing T cell count",
+   "parents": [
+    [
+     "HP:0002843",
+     "Abnormal T cell morphology"
+    ]
+   ],
+   "definition": "The number of T cells in peripheral blood that express FOXP3-expressing is below the lower limit of normal. This finding is determined by flow cytometry."
+  },
+  {
+   "id": "HP:0003593",
+   "label": "Infantile onset",
+   "parents": [
+    [
+     "HP:0410280",
+     "Pediatric onset"
+    ]
+   ],
+   "definition": "Onset of signs or symptoms of disease within the first 12 months of life."
+  },
+  {
+   "id": "HP:0001419",
+   "label": "X-linked recessive inheritance",
+   "parents": [
+    [
+     "HP:0001417",
+     "X-linked inheritance"
+    ]
+   ],
+   "definition": "An X-linked recessive condition would be curated as monoallelic_X_hemizygous and we would understand that those diseases are most commonly observed in males and may not fully manifest when heterozygous in females. Although they can manifest with ameliorated phenotype or manifest if skewed inactivation, etc., we intend that this is implicit in the term as characteristic of many sex-linked disorders and do not anticipate that an additional qualifier term is needed to communicate this, unless the heterozygous phenotype is sufficiently distinct as to be classified as a different disease entity. It is also implicit that monoallelic variants in females with chromosomal anomalies (eg, 45,X) and biallelic variants in females would also meet the allelic requirement."
+  }
+ ],
+ "accessed": "2026-10-09"
+}

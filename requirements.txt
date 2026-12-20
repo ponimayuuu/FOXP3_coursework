@@ -1,0 +1,4 @@
+# Analysis dependencies. PyMOL is installed separately (conda-forge or the installer).
+biopython>=1.83
+matplotlib>=3.8
+numpy>=1.26

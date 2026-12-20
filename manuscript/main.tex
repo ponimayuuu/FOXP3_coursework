@@ -1,0 +1,667 @@
+% =====================================================================
+%  ISBR submission — Research Article
+%  Goncharov E. · FOXP3 p.(Ala384Thr)
+%  Compile with pdfLaTeX. Figures live in figures/.
+% =====================================================================
+\documentclass[a4paper,12pt]{article}
+
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+
+\usepackage[a4paper,top=1.3cm,bottom=2cm,left=1.5cm,right=1.5cm,%
+            marginparwidth=0.5cm]{geometry}
+\usepackage{indentfirst}
+\usepackage{setspace}
+\usepackage{microtype}
+
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{wrapfig}
+\usepackage[usenames]{color}
+\usepackage{colortbl}
+%\usepackage{siunitx} % not needed
+\usepackage[font=small,labelfont=bf,justification=justified]{caption}
+
+\usepackage{amsmath,amsfonts,amssymb,amsthm,mathtools}
+
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+
+\renewcommand{\AA}{\ensuremath{\mathring{A}}}
+\newcommand{\gene}[1]{\textit{#1}}
+\newcommand{\gt}{\textgreater}
+
+\graphicspath{{figures/}}
+\renewcommand{\refname}{References}
+\setlength{\parindent}{1.25em}
+
+% =====================================================================
+\begin{document}
+
+% ------------------------- TITLE PAGE ---------------------------------
+\begin{center}
+  {\Large\bfseries
+  A FOXP3 forkhead variant at the phosphate backbone and its mild,
+  tissue-restricted phenotype
+  \par}
+  \vspace{0.6em}
+  {\normalsize Running title: FOXP3 A384T sits off the read bases\par}
+  \vspace{1.0em}
+  {\large Evgenii Goncharov\par}
+  {\small ITMO University, Saint Petersburg, Russia\par}
+  \vspace{0.4em}
+  {\small Category proposed: \textbf{Research Article} \quad\textbullet\quad
+   20 December 2026\par}
+\end{center}
+\vspace{0.5em}
+
+% ------------------------- ABSTRACT -----------------------------------
+\begin{abstract}
+\sloppy
+\noindent
+Variant effect predictors score a position, but patients carry an allele. \gene{FOXP3}
+NM\_014009.4:c.1150G\gt A p.(Ala384Thr) is scored 0.99 by AlphaMissense, yet the three reported
+hemizygous patients have dermatitis and alopecia with variable enteropathy and no reported
+early-onset diabetes, rather than the classic severe presentation of immune dysregulation,
+polyendocrinopathy, enteropathy, X-linked syndrome. This work asks what the structure of the
+forkhead domain contributes to that discrepancy. The variant was annotated with the Ensembl
+Variant Effect Predictor and placed in the transcript; its position was examined in a monomeric
+predicted model, in a predicted protein-DNA complex, and in the experimental crystal structure
+7TDX; the distribution of reported missense variants over rigid blocks of the fold was taken from
+a predicted aligned error partition; and expression and phenotype were read from tissue, blood
+cell and ontology resources. Ala384 lies in recognition helix H3, but its side chain points at the
+sugar-phosphate backbone: the shortest distance from its beta-carbon to DNA is 4.6 angstroms in
+the crystal and 4.5 angstroms in the predicted complex, while the neighbours Asn383, Arg386 and
+His387 reach the bases within 4 angstroms. The residue is therefore in the second row of the
+interface. This is consistent with published mouse data in which the same substitution broadens
+DNA-binding specificity instead of abolishing binding, and with a phenotype produced at a distance
+through regulatory T cells rather than in the affected organs. A high per-position score should not
+be read as a null allele.
+\end{abstract}
+
+\noindent\textbf{Keywords:}
+FOXP3; forkhead domain; protein--DNA interface; variant interpretation; AlphaMissense;
+predicted aligned error; regulatory T cells
+
+\vspace{0.8em}
+
+% ------------------------- 1 INTRODUCTION ------------------------------
+\section{Introduction}
+
+Regulatory T cells (Treg) hold peripheral tolerance: they suppress effector lymphocytes that have
+escaped thymic selection and would otherwise attack self tissue, and they do so in every organ, for
+life. The transcription factor FOXP3 (UniProt Q9BZS1, 431 residues) defines this lineage. It is not
+merely a marker but the switch that installs and maintains the suppressive program, and the loss of
+that switch is not compensated by the rest of the immune system.
+
+In humans, loss-of-function variants in \gene{FOXP3} cause immune dysregulation,
+polyendocrinopathy, enteropathy, X-linked syndrome (IPEX, OMIM 304790), first attributed to the
+gene in 2001\cite{bennett2001,wildin2001}. The classic presentation begins in the first months of
+life with intractable enteropathy, early-onset type 1 diabetes, eczematoid dermatitis and raised
+immunoglobulin E\cite{gambineri2018}. Because the gene is on the X chromosome, patients are
+hemizygous males; carrier females are healthy, their Treg using the chromosome that carries the
+intact allele. Patients with hypomorphic alleles, however, can present late, mildly, or with only
+one organ involved, and this heterogeneity is now well
+documented\cite{gambineri2018,consonni2021,bacchetta2006}.
+
+FOXP3 is modular. A long disordered N-terminal region (residues 1--196) carries the repressor
+activity, a C2H2 zinc finger (199--222) and a leucine zipper (223--263) mediate oligomerisation,
+and a flexible linker connects them to the forkhead domain (335--423), which binds DNA. Within the
+forkhead fold, recognition helix H3 (378--389) lies in the major groove and reads the sequence.
+Three experimental structures frame the present work: the domain-swapped dimer with NFAT on DNA
+(PDB 3QRF, 2.8 \AA)\cite{bandukwala2011}, the head-to-head dimer on a forkhead site (PDB 7TDX,
+3.1 \AA)\cite{leng2022}, and the multimeric ladder on microsatellite repeats (PDB 8SRP, cryogenic
+electron microscopy, 3.7 \AA)\cite{zhang2023,leng2025}.
+
+This creates a problem for variant interpretation. A per-position predictor returns one number for
+a residue, and for Ala384 that number is high: AlphaMissense\cite{cheng2023} assigns 0.9921, and all
+19 possible substitutions at the position are called likely pathogenic. Yet the patients reported
+with p.(Ala384Thr) are among the milder end of the spectrum, with skin and hair involvement,
+variable enteropathy and no reported early-onset diabetes\cite{consonni2021}. Either the score is
+wrong, or it answers a different question from the one the clinic asks.
+
+Here I ask what the structure of the protein-DNA interface adds to the interpretation of this one
+variant. I locate Ala384 in a monomeric predicted model, in a predicted complex with its DNA site
+and in an experimental crystal structure, place it among the other reported missense variants of the
+fold, and read the result against expression and phenotype data. Ala384 turns out to sit against the
+sugar-phosphate backbone, one row behind the residues that contact the bases, which is the structural
+counterpart of an allele whose DNA-binding specificity is altered rather than lost.
+
+% ------------------------- 2 METHODS -----------------------------------
+\section{Materials and Methods}
+
+\subsection{Variant nomenclature and annotation}
+
+The variant is given on the MANE Select transcript NM\_014009.4 (UniProt Q9BZS1) as
+c.1150G\gt A p.(Ala384Thr), corresponding to GRCh38 chrX:49\,251\,480 C\gt T on the minus strand
+and to dbSNP rs122467170. All residue numbers refer to the 431-residue Q9BZS1 sequence, and all
+genomic coordinates to GRCh38. Annotation used the Ensembl Variant Effect
+Predictor\cite{mclaren2016} REST interface, release 116, accessed 20 December 2026, which returned
+the consequence, the codon change (Gcc/Acc), SIFT\cite{ng2003}, PolyPhen-2\cite{adzhubei2010},
+AlphaMissense\cite{cheng2023} and SpliceAI\cite{jaganathan2019} scores reported in Table~1. The
+clinical classification was taken from ClinVar\cite{landrum2018} accession VCV000011410.12,
+Pathogenic/Likely pathogenic, two-star review status, last evaluated 11 July 2024. Population
+constraint and allele frequency were taken from the gnomAD GraphQL application programming
+interface for ENSG00000049768, release 4.1, accessed 20 December 2026\cite{chen2024}. The transcript structure, the last exon-exon junction (c.1146) and the nonsense-mediated decay
+boundary (c.1096) were computed in earlier coursework from the Ensembl transcript record.
+
+\subsection{Structural models and experimental structures}
+
+Three structural sources were used, and they are not interchangeable. The monomeric predicted model is AlphaFold Database entry AF-Q9BZS1-F1, version 6, with its
+per-residue predicted local distance difference test (pLDDT) document and its predicted aligned
+error (PAE) matrix, downloaded from the database application programming interface on 10 October
+2026\cite{jumper2021,varadi2024}. Confidence is reported throughout in the four conventional bands
+(\gt 90 very high, 70--90 confident, 50--70 low, $\leq$ 50 very low), and PAE is quoted for every
+statement about the relative position of two domains or two chains.
+
+The predicted complex is an AlphaFold 3 prediction run on the AlphaFold
+Server\cite{abramson2024}: full-length FOXP3 (chain A) with an 18-base-pair duplex carrying the
+forkhead core GTAAACA (chains B and C), seed 418\,268\,922, five samples, templates enabled; the
+top-ranked sample model\_0 is the one shown and quoted. The server used four templates, including
+3QRF, so the subfamily protein-DNA geometry is represented in the training inputs and the
+confidence is not a prediction from scratch.
+
+The experimental structures are PDB 7TDX (FOXP3 head-to-head dimer on DNA, X-ray, 3.1
+\AA)\cite{leng2022}, 3QRF (domain-swapped FOXP3-NFAT-DNA, X-ray, 2.8 \AA)\cite{bandukwala2011} and
+8SRP (FOXP3 multimer on TTTG repeats, cryogenic electron microscopy, 3.7 \AA)\cite{zhang2023}, all
+retrieved from the Protein Data Bank on 20 December 2026. Chain A of 7TDX spans residues 322--411.
+A predicted model is not an experimental structure; where both are quoted below, which is which is
+stated each time.
+
+\subsection{Distance, contact and subdomain analysis}
+
+Interatomic distances were computed with Biopython 1.89 from the deposited mmCIF coordinates of
+7TDX, by the script \texttt{dist\_7tdx\_A384.py} in the repository, run on 20 December 2026: for each
+candidate residue, the minimum distance from its side-chain beta-carbon to any DNA atom, and the set
+of protein residues with any atom within 4 \AA{} of any atom of a deoxyribonucleotide, hydrogen
+atoms excluded. Figures of structures were rendered in
+PyMOL 3.1.0 Open-Source from the script in the repository. Interface contacts in the predicted complex were taken
+from the AlphaFold 3 \texttt{contact\_probs} matrix, collapsed to the best probability per residue
+over all 36 nucleotide tokens; the calling cut-off of 0.5 sits in the middle of a plateau, since
+every cut-off from 0.1 to 0.7 returns the same five residues. Rigid blocks of the fold were defined
+from the monomer PAE matrix: a residue pair counts as packed only when PAE is below the threshold in
+both directions, a residue is packed when it has at least 10 such partners at least five residues
+away in sequence, and a subdomain is a connected set of packed residues. The 5 \AA{} threshold was
+used; the partition is stable between 5 and 8 \AA.
+
+\subsection{Variant and phenotype data}
+
+Reported variants were restricted to missense and in-frame deletions with at least one described
+patient in the literature, excluding any variant whose ClinVar germline classification includes
+Benign or Likely benign. The clinical series is the review of atypical, mild and late-onset IPEX by
+Consonni and colleagues\cite{consonni2021}, accessed 27 October 2026, used patient by patient where
+it reports patients and as group rows where it does not. Phenotype terms follow the Human Phenotype
+Ontology\cite{gargano2024}, release 2026-09-01; annotation frequencies for OMIM:304790 were
+retrieved from the ontology application programming interface on 20 December 2026. Features not
+listed in the source are recorded as not reported rather than absent, and features the source calls
+variable are recorded as such. Expression data are the Human Protein Atlas blood cell atlas, version
+26.0, released 11 November 2026\cite{uhlen2019}, and GTEx version 8 median transcripts per
+million\cite{gtex2020}, both accessed 20 December 2026.
+
+\subsection{Reuse of earlier coursework}
+
+This manuscript builds on my homework in this course, as the guidelines intend. The transcript and
+nonsense-mediated decay analysis comes from homework 3; the confidence analysis of AF-Q9BZS1-F1 and
+the AlphaMissense score from homework 4; the AlphaFold 3 complex, its confidence metrics and its
+contact map from homework 5; and the subdomain partition, the variant table and the
+position-variant-phenotype map reproduced as Figure~2 from homework 6. What is new here is the
+analysis of the experimental structure 7TDX, the comparison of predicted and crystallographic
+distances at the interface, the separation of backbone-facing from base-contacting residues, the
+expression figure, and the interpretation that links these to the reported phenotype.
+
+% ------------------------- 3 RESULTS -----------------------------------
+\section{Results}
+
+\subsection{The variant leaves the transcript intact and the protein made}
+
+c.1150G\gt A changes the first base of codon 384 (Gcc to Acc) and is annotated by the Variant
+Effect Predictor as a missense variant with no other consequence. SpliceAI returns zero for all four
+delta scores, so no splicing effect is predicted, and the variant lies 121 nucleotides from the
+nearest intron boundary. The substitution replaces alanine, whose side chain is a single methyl
+group, with threonine, which adds a methyl group and a hydroxyl group on a beta-branched carbon.
+
+The position of the codon in the transcript decides the fate of the messenger RNA. c.1150 lies in
+exon 12, the last of 12 exons, which begins at codon 383; the last exon-exon junction is at c.1146
+and the nonsense-mediated decay boundary therefore at c.1096. A missense change cannot trigger decay
+in any case, but the comparison matters: alleles with a premature stop upstream of c.1096 are
+degraded and make essentially no protein, whereas this allele makes a full-length protein carrying
+one altered residue. No protein and defective protein is the first branch of the argument, and it
+separates p.(Ala384Thr) from the truncating alleles of classic IPEX. The six determinants of the variant are collected in
+Table~\ref{tab:determinants}.
+
+The variant is absent from gnomAD release 4.1, and \gene{FOXP3} is strongly constrained: the
+probability of loss-of-function intolerance is 0.9998 and the observed-to-expected ratio for
+loss-of-function variants is 0.16 (90\% confidence interval 0.084--0.337, five observed against
+31.16 expected), while missense variants are depleted far more weakly, at 0.691 (0.624--0.768).
+Constraint of this shape establishes that losing the gene is not tolerated and says nothing about
+how much function a particular missense allele retains.
+
+% ---------- TABLE 1 ----------------------------------------------------
+\begin{table}[htbp]
+  \centering
+  \caption{The six determinants for \gene{FOXP3} NM\_014009.4:c.1150G\gt A p.(Ala384Thr).
+           Each row states one determinant of the inference from variant to phenotype, the finding,
+           and the resource it came from with its release and access date. pLDDT, predicted local
+           distance difference test; PAE, predicted aligned error; nTPM, normalised transcripts per
+           million; TPM, transcripts per million. All distances are in angstroms and are the minimum
+           distance from the beta-carbon of residue 384 to any DNA atom. Databases accessed 20
+           December 2026 unless stated.}
+  \label{tab:determinants}
+  \small
+  \begin{tabular}{@{}p{0.4cm}p{2.5cm}p{9.2cm}p{4.0cm}@{}}
+    \toprule
+    \# & Determinant & Finding & Source \\
+    \midrule
+    1 & Variant type        & Missense, Gcc/Acc; GRCh38 chrX:49\,251\,480 C\gt T; rs122467170;
+                              SpliceAI zero for all four deltas; AlphaMissense 0.9921; SIFT 0;
+                              PolyPhen-2 0.695; ClinVar VCV000011410.12 Pathogenic/Likely
+                              pathogenic, two stars
+                              & Ensembl VEP release 116; ClinVar \\[0.3em]
+    2 & Transcript fate     & Missense in exon 12 of 12; last junction c.1146, decay boundary
+                              c.1096; nonsense-mediated decay not applicable; full-length protein
+                              made
+                              & Ensembl transcript NM\_014009.4 \\[0.3em]
+    3 & Location in protein & Recognition helix H3 (378--389) of the forkhead domain (335--423);
+                              pLDDT 95.4 in the monomer model, 98.9 in the predicted complex;
+                              contact probability with DNA 0.90; beta-carbon 4.52 \AA{} from DNA in
+                              the predicted complex and 4.62 \AA{} from a backbone phosphate in
+                              7TDX, where it is \emph{not} among the residues within 4 \AA{} of DNA
+                              & AF-Q9BZS1-F1 v6; AlphaFold 3 model\_0; PDB 7TDX \\[0.3em]
+    4 & Mechanism           & Gene strongly constrained (pLI 0.9998; loss-of-function ratio 0.16,
+                              90\% CI 0.084--0.337; missense ratio 0.691); variant absent from the
+                              population. In mice the same substitution broadens DNA-binding
+                              specificity and suppresses \gene{Batf}, giving tissue-restricted
+                              rather than systemic inflammation
+                              & gnomAD r4.1; Hayatsu et al.\cite{hayatsu2017} \\[0.3em]
+    5 & Inheritance         & X-linked recessive (HP:0001419); hemizygous males affected; carrier
+                              females healthy, their Treg using the intact chromosome
+                              & HPO release 2026-09-01 \\[0.3em]
+    6 & Expression          & T-reg 52.0 nTPM against $\leq$ 4.6 nTPM in every other blood cell
+                              type; bulk tissue maxima in spleen 2.7, whole blood 2.01, skin 1.94
+                              and terminal ileum 1.61 TPM, pancreas 0.085 TPM
+                              & HPA v26.0; GTEx v8 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection{Ala384 faces the phosphate backbone, not the bases}
+
+In the monomeric predicted model, residue 384 has a pLDDT of 95.4, in the very high band, within a
+forkhead domain whose mean is 87.7. That confidence licenses a statement about where the residue
+sits in the fold, in recognition helix H3, and nothing about the effect of the substitution, because
+the model is of the wild-type sequence. The model also contains no DNA, so on its own it cannot say
+whether the residue is at the interface at all, and the PAE between the zinc finger plus leucine
+zipper unit and the forkhead domain is 26.1 \AA{} against a ceiling of 31.75 \AA, so the two units
+must be analysed separately.
+
+The predicted complex answers the interface question directly. For the top-ranked sample the
+interface confidence between the protein chain and each DNA strand is 0.95, above the conventional
+threshold of 0.8, while the whole-structure confidence of 0.41 reflects the 59\% of the chain that is
+disordered rather than a poor interface. Five residues exceed the contact cut-off, all of them in or
+immediately after helix H3: Asn383 (1.00), Ala384 (0.90), Arg386 (1.00), His387 (0.91) and Ser390
+(1.00), each with a PAE of about 1.1 \AA{} in both directions and a pLDDT between 97.0 and 98.9. On the contact map alone, Ala384 is simply one of five interface residues.
+
+The crystal structure separates them. In 7TDX, the beta-carbon of Ala384 is 4.62 \AA{} from atom OP2
+of a thymidine in the DNA backbone, and Ala384 is \emph{not} among the 15 chain A residues with any
+atom within 4 \AA{} of DNA, a list that includes Arg337, Phe340, Thr341, Tyr342, Leu360, Tyr364,
+Thr380, Asn383, Arg386, His387, Ser390, Arg397, Glu399, Ala404 and Trp406. Its closest approach is to
+the sugar-phosphate backbone, and its immediate neighbours Asn383, Arg386 and His387, which read the
+bases of the GTAAACA core, are the ones in contact. The predicted complex gives 4.52 \AA{} for the
+same measurement, so model and experiment agree to within 0.1 \AA{} at this position, which is well
+inside what a 3.1 \AA{} structure can resolve.
+
+A single contact probability hides this distinction. Ala384 is in the recognition helix and close to
+DNA, but it is in the second row: it abuts the backbone while its neighbours make the base-specific
+contacts (Figure~\ref{fig:structure}). Threonine adds volume and a hydroxyl group exactly where the
+helix packs against that backbone, which predicts a change in how the helix seats on DNA rather than
+the loss of the contacts that determine which sequence is read.
+
+% ---------- FIGURE 1 ---------------------------------------------------
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{fig1_A384_DNA_labelled.png}
+  \caption{\textbf{Ala384 lies against the DNA backbone, behind the base-contacting residues of
+           helix H3.} AlphaFold 3 prediction of full-length FOXP3 with an 18-base-pair duplex
+           carrying the forkhead core GTAAACA (sample model\_0 of five, seed 418\,268\,922,
+           templates enabled); only the forkhead domain, residues 335--423 of chain A, is shown.
+           Protein cartoon in grey with recognition helix H3 (residues 378--389) in light blue; the
+           DNA duplex (chains B and C) in wheat. Side chains with a predicted contact probability
+           above 0.5 for DNA are shown as sticks and labelled: Asn383, Arg386, His387 and Ser390 in
+           slate, each of which contacts a base, and Ala384 in red as spheres. The view is oriented
+           on residues 378--390, looking into the major groove. The minimum distance from the
+           beta-carbon of Ala384 to any DNA atom is 4.52 \AA{} in this model and 4.62 \AA{} to a
+           backbone phosphate in the experimental structure PDB 7TDX (X-ray, 3.1 \AA). A predicted
+           model is not an experimental structure; the distances agree here, but the model was
+           produced with FOXP-family protein-DNA templates, including PDB 3QRF.}
+  \label{fig:structure}
+\end{figure}
+
+\subsection{Reported variants share the fold but not the position}
+
+Reading the monomer PAE matrix as a partition gives two rigid blocks and not the three domains the
+databases annotate: one block of residues 198--261, the leucine zipper with the edge of the zinc
+finger, and one of residues 330--414, the forkhead domain without its last nine residues. Between
+them the median PAE is 28 \AA{} and no residue pair falls below the threshold, which is the flexible
+linker. Of the twelve reported variant positions that pass the inclusion rules, four lie in the
+first block, seven in the second, and one in the linker six residues before it, so the 2.8\% of the
+chain that carries these variants sits almost entirely in the 31\% of it that is rigid.
+
+Within the forkhead block the positions are nevertheless distinct. Ala384 is the only one of them
+that reaches the DNA contact cut-off in the predicted complex. Arg347His, Met370Ile, Lys393Met,
+Arg397Gln and Val408Met are in the same rigid block, and Arg397 is among the residues within 4
+\AA{} of DNA in 7TDX, yet they occupy different parts of the fold and need not act in the same way
+(Figure~\ref{fig:pvpmap}). Among patients whose enteropathy status is stated, presentations without
+enteropathy occur only with variants in or immediately before this block, while variants in the same
+block also produce enteropathy in other patients. That pattern describes an ascertainment-limited series rather than testing anything: three of the
+five explicit absences come from one variant, the source is a review of atypical and mild disease by
+design, and the first block contributes only group rows in which an individual absence could not
+have been recorded.
+
+% ---------- FIGURE 2 ---------------------------------------------------
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.9\textwidth]{fig2_pvp_map.png}
+  \caption{\textbf{Position-variant-phenotype map of reported \gene{FOXP3} missense and in-frame
+           variants.} Four panels, one trait each: chronic diarrhoea (HP:0002028), type I diabetes
+           mellitus (HP:0100651), eczematoid dermatitis (HP:0000964) and nephropathy (HP:0000112).
+           In every panel both axes are the residue number along the 431-residue chain of UniProt
+           Q9BZS1, and the green background is the predicted aligned error matrix of AF-Q9BZS1-F1
+           v6, darker meaning a lower error in angstroms. Dashed boxes mark the two rigid blocks
+           called from that matrix at a 5 \AA{} threshold applied in both directions (residues
+           198--261 and 330--414), which are narrower than the annotated domains. One horizontal
+           line per admitted variant, drawn at its residue position: solid red, the trait is
+           reported present in at least one patient carrying it; solid blue, the trait is reported
+           examined and absent; dashed red and blue, both occur among those patients, with the
+           counts given at the right-hand margin as nP/nA; grey dotted, the trait is not reported
+           for that variant or the source calls it variable, neither of which means absent.
+           Variants admitted are missense and in-frame deletions with at least one described
+           patient, excluding any variant with a Benign or Likely benign submission in ClinVar;
+           patients are from the review of atypical IPEX by Consonni et al.\cite{consonni2021},
+           accessed 27 October 2026. Explicit absences exist only for diarrhoea, so the other three
+           panels carry no blue lines by construction.}
+  \label{fig:pvpmap}
+\end{figure}
+
+\subsection{The gene acts in regulatory T cells, and the mouse allele is not a null}
+
+\gene{FOXP3} expression is almost confined to one cell type. In the blood cell atlas, T-reg reach
+52.0 nTPM while memory CD4 T cells reach 4.6 and every other population, myeloid cells and B cells
+included, is at or below 0.2 nTPM. Across bulk tissues the highest medians are testis 2.84, spleen
+2.7, whole blood 2.01, sun-exposed skin 1.94 and terminal ileum 1.61 transcripts per million, while
+the pancreas, the organ that fails in classic IPEX, is at 0.085 (Figure~\ref{fig:expression}). The signal in skin and gut is what infiltrating or resident T-reg
+contribute, not expression by the parenchyma. The organs therefore fail not because FOXP3 works in
+them, but because the cells that protect them do not work; the phenotype is produced at a distance,
+through tolerance.
+
+Functional data place the substitution itself. Hayatsu and colleagues made mice carrying three
+missense variants taken from IPEX patients\cite{hayatsu2017}. Two of them, I363V and R397W, behaved
+as ordinary loss of function with inflammation in many organs. A384T did not: the inflammation was
+restricted to particular non-lymphoid tissues, because A384T Treg failed to compete with pathogenic
+T cells specifically in those tissues, and at the molecular level the substitution broadened the
+DNA-binding specificity of the protein and lowered expression of \gene{Batf}. This is not a weaker
+version of loss of function. It is a change in which sequences are bound and therefore in which
+genes are regulated, which is precisely what a residue that re-seats the recognition helix without
+displacing the base-reading contacts would be expected to produce.
+
+% ---------- FIGURE 3 ---------------------------------------------------
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{fig3_FOXP3_expression.png}
+  \caption{\textbf{\gene{FOXP3} is expressed in regulatory T cells rather than in the organs
+           affected in IPEX.} \textbf{A}, median expression across bulk tissues, in transcripts per
+           million, GTEx version 8 (gene ENSG00000049768.14, GENCODE v26), tissues sorted by value;
+           note the pancreas at 0.085 transcripts per million. \textbf{B}, expression across blood
+           cell types, in normalised transcripts per million, Human Protein Atlas version 26.0 blood
+           cell atlas (released 11 November 2026); regulatory T cells are highlighted in red and
+           every other bar is grey. Both panels show bulk transcript levels, so a value for a tissue
+           includes the immune cells present in it; neither panel is single-cell data. Both
+           resources accessed 20 December 2026.}
+  \label{fig:expression}
+\end{figure}
+
+\subsection{The reported phenotype is mild and skin-dominated}
+
+The three reported hemizygous patients carrying p.(Ala384Thr) are described as a group rather than
+individually\cite{consonni2021}. Eczematoid dermatitis (HP:0000964) is present and alopecia
+(HP:0001596) is reported; enteropathy is called variable, so no single value can be assigned to the
+group; and type I diabetes mellitus (HP:0100651) does not appear in the record. Table~\ref{tab:hpo}
+sets these against the frequencies with which the same terms are annotated to IPEX as a whole. The
+contrast is clearest for diabetes, annotated in 43 of 88 patients overall and not reported in these
+three, and for diarrhoea, annotated in 28 of 28 and variable here, while alopecia, an uncommon
+feature overall at 10 of 88, is one of the features that is present.
+
+The wording matters: the source lists features that are present, so a feature that is not listed is
+not reported rather than examined and absent. The absence of early-onset diabetes in three patients
+is consistent with a milder allele, not evidence that the allele cannot cause diabetes, and three
+patients from one review of deliberately atypical cases cannot establish a genotype-phenotype rule.
+
+% ---------- TABLE 2 ----------------------------------------------------
+\begin{table}[htbp]
+  \centering
+  \caption{Phenotype of the reported p.(Ala384Thr) patients as Human Phenotype Ontology terms,
+           against the annotation of IPEX (OMIM:304790) as a whole. Column three refers to the three
+           hemizygous patients described as a group by Consonni et al.\cite{consonni2021}: P,
+           reported present; variable, the source calls the feature variable within the group; NR,
+           not reported, meaning the feature does not appear in the record and was not stated to be
+           absent. Column four gives the HPO annotation frequency for OMIM:304790 as patients with
+           the feature over patients assessed, which comes from a different and larger set of
+           reports and is therefore not a control group. HPO release 2026-09-01, annotations
+           accessed 20 December 2026.}
+  \label{tab:hpo}
+  \small
+  \begin{tabular}{@{}p{2.6cm}p{5.4cm}p{3.0cm}p{3.4cm}@{}}
+    \toprule
+    HPO ID & Label & p.(Ala384Thr), $n=3$ & IPEX overall \\
+    \midrule
+    HP:0000964 & Eczematoid dermatitis            & P        & 97/116 \\
+    HP:0001596 & Alopecia                         & P        & 10/88  \\
+    HP:0002028 & Chronic diarrhea                 & variable & 28/28  \\
+    HP:0011473 & Villous atrophy                  & NR       & 40/88  \\
+    HP:0100651 & Type I diabetes mellitus         & NR       & 43/88  \\
+    HP:0003212 & Increased circulating IgE        & NR       & 102/111 \\
+    HP:0500093 & Food allergy                     & NR       & 42/116 \\
+    HP:0001508 & Failure to thrive                & NR       & 66/88  \\
+    HP:0001419 & X-linked recessive inheritance   & P        & mode of inheritance \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+% ------------------------- 4 DISCUSSION --------------------------------
+\section{Discussion}
+
+The short answer to the question of this paper is that the predictor and the clinic are describing
+different things, and the structure shows where they part company. AlphaMissense scores a position,
+and position 384 is genuinely intolerant: every substitution there is called likely pathogenic, the
+gene is strongly constrained, and the residue is in the recognition helix of the DNA-binding domain.
+What the score cannot encode is that the side chain there does not read a base: in 7TDX it is 4.6
+\AA{} from a backbone phosphate while Asn383, Arg386 and His387 are within 4 \AA{} of the bases, so a
+larger, polar threonine changes how helix H3 seats against the duplex without removing the contacts
+that select the sequence. An allele of that kind produces altered specificity,
+which is what the mouse model shows\cite{hayatsu2017}, and altered specificity produces a
+tissue-restricted rather than a systemic failure of tolerance. Pathogenic and null are not the same
+claim.
+
+The closest parallel in the seminar corpus comes from MeCP2, presented by P. Ugreninov\cite{sem-ugreninov}. Cuddapah and
+colleagues showed, in a cohort of Rett syndrome patients, that the clinical severity of \gene{MECP2}
+variants depends on which variant is present rather than merely on the domain affected: p.Arg133Cys,
+which alters an arginine that contacts DNA in the methyl-CpG-binding domain but still permits
+binding of methylated DNA, gave the mildest clinical severity score of all genotypes examined,
+18.0 against 24.5 for p.Arg106Trp\cite{cuddapah2014}, and the independent Rett Networked Database
+analysis found the same variant over-represented among atypical, milder presentations\cite{frullanti2019}.
+My result agrees with that and extends it to a second X-linked DNA-binding protein: here too two
+variants in the same DNA-binding module behave differently, and the discriminator is which part of
+the DNA each side chain faces. The division between the backbone-facing Ala384 and the
+base-contacting Asn383, Arg386 and His387 is the same division, drawn at the level of contacts
+rather than domains.
+
+The second source constrains the interpretation rather than supporting it. In her seminar,
+O. Danilova presented a deep mutational scan of rhodopsin\cite{sem-danilova} in which the functional consequence of
+several thousand missense substitutions was measured directly, and in which computational predictors,
+AlphaMissense included, agreed with the measurements for some classes of defect and diverged for
+others. The lesson transfers unchanged: 0.9921 says that substitutions at this position are deleterious,
+not how much function the protein retains, because a predictor trained to separate pathogenic from
+benign variants has no target variable for partial loss or for altered specificity. My structural
+argument is constrained in the same way. It explains why a mild phenotype is compatible with a high
+score but does not quantify the residual activity of Thr384, which only a functional assay of DNA
+binding and target occupancy could.
+
+The third source, presented by S. Sukhareva\cite{sem-sukhareva}, is the solution structure of the E200K variant of the
+human prion protein, which showed that the substitution leaves the fold essentially unchanged and
+alters the electrostatic surface instead, locating the pathogenic mechanism in interaction rather
+than in stability\cite{zhang2000}. The same reasoning applies here, which is how my result applies that method to a new case: Ala384
+sits in a very confidently predicted helix, pLDDT 95.4 in the monomer and 98.9 in the complex,
+patients make full-length protein, and nothing in the data suggests the domain unfolds. The defect
+has to be sought at the interface, and that is where the measurements point.
+
+Two of my own seminar papers bear on the structural part. Leng and colleagues showed that FOXP3 can
+adopt two distinct dimerisation states with divergent functional consequences\cite{leng2022}, and
+7TDX, the structure used here, is the head-to-head dimer from that work; Zhang and colleagues then
+showed that FOXP3 recognises microsatellite repeats and bridges DNA through
+multimerisation\cite{zhang2023,leng2025}. Both raise a question this analysis cannot answer, because my distance is measured in one assembly
+on one DNA sequence. Whether a threonine at 384 affects the canonical forkhead site and the
+repeat-bound ladder to the same degree is open, and a specificity-broadening allele is exactly where
+the two might differ. That is a hypothesis for future work, not a conclusion of this one.
+
+For practice, the consequence is narrow but usable. When a missense variant falls in a DNA-binding
+domain, the useful question is not whether it is in the domain but which atoms its side chain faces,
+and that is answerable from an experimental structure when one exists and, with care, from a
+predicted complex when one does not. Here the predicted complex and the crystal structure agree to
+0.1 \AA{} at the residue of interest, but that agreement was obtained with FOXP-family protein-DNA
+templates available to the predictor and should not be generalised. Under the American College of Medical Genetics framework\cite{richards2015} the predictor score is
+computational evidence and nothing more, and the structural observation reported here does not change
+its weight; what it changes is the expectation of severity once the variant is called. A
+contact probability of 0.90 was enough to call Ala384 an interface residue and not enough to tell
+me which row of the interface it occupies; the crystal structure was needed for that, and the
+distinction carried the whole argument.
+
+The limitations bound every claim above. The monomer and the complex are predictions, and pLDDT and
+PAE describe a model rather than a measurement. 7TDX is experimental, but it is a 3.1 \AA{} structure
+of one dimer on one site, and side-chain positions at that resolution carry real uncertainty, so
+4.62 \AA{} should be read as about 4.6 \AA. No mutant was modelled and no free energy change
+computed, so every statement about Thr384 is a geometric expectation, not a calculation. The functional evidence is from
+mice, and the step from broadened specificity in a mouse to a mild tissue-restricted phenotype in a
+human is an inference. The clinical evidence is three patients described as a group in one review
+that selected for atypical disease, with features recorded as not reported rather than absent, and
+with no functional or expression data of their own. What would settle the open questions is a
+binding-specificity measurement for the human Thr384 protein, ideally a selection experiment over
+both the canonical site and the repeat arrays, together with a larger patient series in which
+diabetes status is explicitly assessed.
+
+% ------------------------- 5 CONCLUSION --------------------------------
+\section{Conclusion}
+
+p.(Ala384Thr) is not a null allele: the variant is a missense change in the last exon of
+\gene{FOXP3}, nonsense-mediated decay does not apply, and a full-length protein is made.
+Structurally, Ala384 lies in recognition helix H3 but faces the sugar-phosphate backbone rather than
+the bases, with its beta-carbon 4.6 \AA{} from a phosphate in the crystal structure and 4.5 \AA{}
+from DNA in the predicted complex, one row behind the base-contacting Asn383, Arg386 and His387.
+That geometry is what an allele of altered rather than abolished DNA-binding specificity looks like,
+and it is consistent with the published mouse data. Because \gene{FOXP3} is expressed almost only in
+regulatory T cells, the affected organs fail through a loss of tolerance rather than through any
+local requirement for the protein, and a partial, specificity-shifting defect is compatible with the
+mild, skin-dominated presentation reported in these patients. A high per-position predictor score
+marks an intolerant position; it does not grade the allele.
+
+% ------------------------- DECLARATIONS --------------------------------
+\section*{Declarations}
+
+\paragraph{Data availability.}
+All inputs, scripts, session files and model coordinates needed to reproduce this work are in the
+public repository \url{https://github.com/ponimayuuu/FOXP3_coursework}
+and comprise: the AlphaFold Database model AF-Q9BZS1-F1 v6 with its pLDDT and PAE documents; the
+AlphaFold Server job request and all five output samples of the FOXP3-DNA prediction; the analysis
+scripts of homework 3 to homework 6 that produced the subdomain partition, the contact map and the
+position-variant-phenotype map; the deposited coordinates of 7TDX together with the script that computes the
+distances quoted here and its output; the PyMOL script that renders Figure~1; the script that
+renders Figure~3; the variant and phenotype tables as comma-separated files; and the database snapshot
+recording every value quoted here with its release and access date. The experimental structures are
+available from the Protein Data Bank under accessions 7TDX, 3QRF and 8SRP.
+
+\paragraph{Use of artificial intelligence.}
+Claude (Anthropic) was used in the preparation of this manuscript. It was used for minor language
+corrections, polishing and debugging code scripts, preparing a GitHub repository. All numerical
+results were produced by the scripts in the repository and checked by the author against the primary
+resources; every reference was verified to exist and was read by the author; the scientific
+interpretation and the conclusions are the author's own and were reviewed and revised by the author
+before submission.
+
+\paragraph{Conflict of interest.}
+None declared.
+
+\paragraph{Acknowledgements.}
+I thank Leonid Zhozhikov for the course and for the seminar series, and the fellow authors of this
+issue whose presentations are cited here, in particular P. Ugreninov, O. Danilova and S. Sukhareva,
+whose papers shaped the Discussion.
+
+% ------------------------- REFERENCES ----------------------------------
+\begin{thebibliography}{99}
+
+\bibitem{bennett2001} Bennett CL, Christie J, Ramsdell F, et al. The immune dysregulation, polyendocrinopathy, enteropathy, X-linked syndrome (IPEX) is caused by mutations of FOXP3. \textit{Nat Genet}. 2001;27(1):20--21. doi:10.1038/83713
+
+\bibitem{wildin2001} Wildin RS, Ramsdell F, Peake J, et al. X-linked neonatal diabetes mellitus, enteropathy and endocrinopathy syndrome is the human equivalent of mouse scurfy. \textit{Nat Genet}. 2001;27(1):18--20. doi:10.1038/83707
+
+\bibitem{gambineri2018} Gambineri E, Ciullini Mannurita S, Hagin D, et al. Clinical, immunological, and molecular heterogeneity of 173 patients with the phenotype of immune dysregulation, polyendocrinopathy, enteropathy, X-linked (IPEX) syndrome. \textit{Front Immunol}. 2018;9:2411. doi:10.3389/fimmu.2018.02411
+
+\bibitem{consonni2021} Consonni F, Ciullini Mannurita S, Gambineri E. Atypical presentations of IPEX: expect the unexpected. \textit{Front Pediatr}. 2021;9:643094. doi:10.3389/fped.2021.643094
+
+\bibitem{bacchetta2006} Bacchetta R, Passerini L, Gambineri E, et al. Defective regulatory and effector T cell functions in patients with FOXP3 mutations. \textit{J Clin Invest}. 2006;116(6):1713--1722. doi:10.1172/JCI25112
+
+\bibitem{bandukwala2011} Bandukwala HS, Wu Y, Feuerer M, et al. Structure of a domain-swapped FOXP3 dimer on DNA and its function in regulatory T cells. \textit{Immunity}. 2011;34(4):479--491. doi:10.1016/j.immuni.2011.02.017
+
+\bibitem{leng2022} Leng F, Zhang W, Ramirez RN, et al. The transcription factor FoxP3 can fold into two dimerization states with divergent implications for regulatory T cell function and immune homeostasis. \textit{Immunity}. 2022;55(8):1354--1369.e8. doi:10.1016/j.immuni.2022.07.002
+
+\bibitem{zhang2023} Zhang W, Leng F, Wang X, et al. FOXP3 recognizes microsatellites and bridges DNA through multimerization. \textit{Nature}. 2023;624:433--441. doi:10.1038/s41586-023-06793-z
+
+\bibitem{leng2025} Leng F, Merino-Urteaga R, Wang X, et al. Ultrastable and versatile multimeric ensembles of FoxP3 on microsatellites. \textit{Mol Cell}. 2025;85(8):1509--1524.e7. doi:10.1016/j.molcel.2025.03.005
+
+\bibitem{cheng2023} Cheng J, Novati G, Pan J, et al. Accurate proteome-wide missense variant effect prediction with AlphaMissense. \textit{Science}. 2023;381(6664):eadg7492. doi:10.1126/science.adg7492
+
+\bibitem{hayatsu2017} Hayatsu N, Miyao T, Tachibana M, et al. Analyses of a mutant Foxp3 allele reveal BATF as a critical transcription factor in the differentiation and accumulation of tissue regulatory T cells. \textit{Immunity}. 2017;47(2):268--283.e9. doi:10.1016/j.immuni.2017.07.008
+
+\bibitem{mclaren2016} McLaren W, Gil L, Hunt SE, et al. The Ensembl Variant Effect Predictor. \textit{Genome Biol}. 2016;17:122. doi:10.1186/s13059-016-0974-4
+
+\bibitem{ng2003} Ng PC, Henikoff S. SIFT: predicting amino acid changes that affect protein function. \textit{Nucleic Acids Res}. 2003;31(13):3812--3814. doi:10.1093/nar/gkg509
+
+\bibitem{adzhubei2010} Adzhubei IA, Schmidt S, Peshkin L, et al. A method and server for predicting damaging missense mutations. \textit{Nat Methods}. 2010;7(4):248--249. doi:10.1038/nmeth0410-248
+
+\bibitem{jaganathan2019} Jaganathan K, Kyriazopoulou Panagiotopoulou S, McRae JF, et al. Predicting splicing from primary sequence with deep learning. \textit{Cell}. 2019;176(3):535--548.e24. doi:10.1016/j.cell.2018.12.015
+
+\bibitem{landrum2018} Landrum MJ, Lee JM, Benson M, et al. ClinVar: improving access to variant interpretations and supporting evidence. \textit{Nucleic Acids Res}. 2018;46(D1):D1062--D1067. doi:10.1093/nar/gkx1153
+
+\bibitem{chen2024} Chen S, Francioli LC, Goodrich JK, et al. A genomic mutational constraint map using variation in 76,156 human genomes. \textit{Nature}. 2024;625:92--100. doi:10.1038/s41586-023-06045-0
+
+\bibitem{jumper2021} Jumper J, Evans R, Pritzel A, et al. Highly accurate protein structure prediction with AlphaFold. \textit{Nature}. 2021;596:583--589. doi:10.1038/s41586-021-03819-2
+
+\bibitem{varadi2024} Varadi M, Bertoni D, Magana P, et al. AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences. \textit{Nucleic Acids Res}. 2024;52(D1):D368--D375. doi:10.1093/nar/gkad1011
+
+\bibitem{abramson2024} Abramson J, Adler J, Dunger J, et al. Accurate structure prediction of biomolecular interactions with AlphaFold 3. \textit{Nature}. 2024;630:493--500. doi:10.1038/s41586-024-07487-w
+
+\bibitem{gargano2024} Gargano MA, Matentzoglu N, Coleman B, et al. The Human Phenotype Ontology in 2024: phenotypes around the world. \textit{Nucleic Acids Res}. 2024;52(D1):D1333--D1346. doi:10.1093/nar/gkad1005
+
+\bibitem{uhlen2019} Uhlen M, Karlsson MJ, Zhong W, et al. A genome-wide transcriptomic analysis of protein-coding genes in human blood cells. \textit{Science}. 2019;366(6472):eaax9198. doi:10.1126/science.aax9198
+
+\bibitem{gtex2020} GTEx Consortium. The GTEx Consortium atlas of genetic regulatory effects across human tissues. \textit{Science}. 2020;369(6509):1318--1330. doi:10.1126/science.aaz1776
+
+\bibitem{richards2015} Richards S, Aziz N, Bale S, et al. Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology. \textit{Genet Med}. 2015;17(5):405--424. doi:10.1038/gim.2015.30
+
+% ---- seminar corpus (guidelines, section 5) ----
+\bibitem{cuddapah2014} Cuddapah VA, Pillai RB, Shekar KV, et al. Methyl-CpG-binding protein 2 (MECP2) mutation type is associated with disease severity in Rett syndrome. \textit{J Med Genet}. 2014;51(3):152--158. doi:10.1136/jmedgenet-2013-102113
+
+\bibitem{frullanti2019} Frullanti E, Papa FT, Grillo E, et al. Analysis of the phenotypes in the Rett Networked Database. \textit{Int J Genomics}. 2019;2019:6956934. doi:10.1155/2019/6956934
+
+\bibitem{zhang2000} Zhang Y, Swietnicki W, Zagorski MG, Surewicz WK, S\"onnichsen FD. Solution structure of the E200K variant of human prion protein: implications for the mechanism of pathogenesis in familial prion diseases. \textit{J Biol Chem}. 2000;275(43):33650--33654. doi:10.1074/jbc.C000483200
+
+% ---- seminar presentations ----
+\bibitem{sem-ugreninov} Ugreninov P. Seminar presentation on Cuddapah et al., 2014. ITMO Structural Bioinformatics seminar series, 2026.
+
+\bibitem{sem-danilova} Danilova O. Seminar presentation on Manian et al., deep mutational scanning of rhodopsin, 2026. ITMO Structural Bioinformatics seminar series, 2026.
+
+\bibitem{sem-sukhareva} Sukhareva S. Seminar presentation on Zhang et al., 2000. ITMO Structural Bioinformatics seminar series, 2026.
+
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,36 @@
+{
+ "file": "/tmp/pdb7tdx/7tdx.cif",
+ "chains": [
+  "A",
+  "B",
+  "C"
+ ],
+ "dna_atoms": 571,
+ "protein_atoms": 778,
+ "cutoff_A": 4.0,
+ "residue": "ALA384 (chain A)",
+ "min_dist_CB_to_DNA_A": 4.62,
+ "min_dist_CB_partner": "C4 DT OP2",
+ "min_dist_CA_to_DNA_A": 4.81,
+ "min_dist_CA_partner": "C4 DT C7",
+ "residues_within_cutoff": {
+  "A": [
+   "ARG337",
+   "PHE340",
+   "THR341",
+   "TYR342",
+   "LEU360",
+   "TYR364",
+   "THR380",
+   "ASN383",
+   "ARG386",
+   "HIS387",
+   "SER390",
+   "ARG397",
+   "GLU399",
+   "ALA404",
+   "TRP406"
+  ]
+ },
+ "target_within_cutoff": false
+}

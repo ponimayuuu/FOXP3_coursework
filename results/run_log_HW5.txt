@@ -1,0 +1,88 @@
+
+=== PART 1: global and per-chain confidence ===
+sample          ptm   iptm  ranking  clash  disord
+model_0       0.410  0.950    1.140    0.0    0.59
+model_1       0.400  0.950    1.140    0.0    0.59
+model_2       0.400  0.950    1.140    0.0    0.59
+model_3       0.400  0.950    1.140    0.0    0.59
+model_4       0.400  0.950    1.130    0.0    0.58
+
+top sample = model_0; chains = ['A', 'B', 'C']
+chain_ptm : {'A': 0.36, 'B': 0.02, 'C': 0.02}
+chain_iptm: {'A': 0.95, 'B': 0.72, 'C': 0.72}
+chain_pair_iptm (row i, col j):
+ [[0.36 0.95 0.95]
+ [0.95 0.02 0.5 ]
+ [0.95 0.5  0.02]]
+chain_pair_pae_min (row = aligned on, col = scored):
+ [[0.76 1.06 1.05]
+ [1.08 0.78 1.05]
+ [1.05 1.04 0.78]]
+
+tokens: 467 (431 in chain A, 36 in partners)
+max |contact_probs - top| across samples: 0
+max |PAE - top|           across samples: 23 A
+PAE blocks (aligned on first chain, error of second):
+  A->B: min 1.10  median 28.90
+  A->C: min 1.00  median 28.90
+  B->A: min 1.10  median 24.40
+  B->C: min 1.00  median 2.50
+  C->A: min 1.10  median 24.30
+  C->B: min 1.00  median 2.50
+
+=== PART 2: inter-chain contact map ===
+   cut  n residues
+  0.05           8
+   0.1           5
+   0.2           5
+   0.3           5
+   0.5           5
+   0.7           5
+   0.9           4
+
+residues with max contact_probs > 0.5: 5
+383, 384, 386, 387, 390
+
+contact_probs x PAE quadrants (inter-chain pairs):
+  high cp (>0.5) & low PAE (<5)          11
+  high cp (>0.5) & high PAE (>10)         0
+  low cp (<0.1) & low PAE (<5)         3280
+  low cp (<0.1) & high PAE (>10)      11438
+  middling cp (0.1-0.5)                   2
+
+=== PART 3: residues -> regions ===
+  383-387: Forkhead domain (IPR001766)
+  390-390: Forkhead domain (IPR001766)
+variant A384T: max contact_probs 0.900 (with B7), min PAE to DNA 1.10 A
+
+=== PART 4: ruler vs probability (all samples) ===
+largest spread of one inter-chain distance across samples: 65.7 A
+  centre  AUC(cp vs <8 A in top sample) 0.610   Brier(cp vs 5-sample freq) 0.0017
+  pbeta   AUC(cp vs <8 A in top sample) 1.000   Brier(cp vs 5-sample freq) 0.0000
+top disagreements (cp vs fraction of 5 samples with CA/C1' < 8 A):
+   405 x C8    cp 0.00  CA/C1' [7.8, 7.7, 7.7, 7.7, 7.6]  pseudo-beta [16.4, 16.3, 16.3, 16.3, 16.2]  PAE 1.6/1.5  pLDDT 98.0
+   397 x C9    cp 0.00  CA/C1' [7.6, 7.5, 7.4, 7.5, 7.5]  pseudo-beta [13.2, 13.2, 13.1, 13.1, 13.2]  PAE 1.6/1.4  pLDDT 94.5
+   397 x C8    cp 0.00  CA/C1' [7.8, 7.6, 7.6, 7.6, 7.5]  pseudo-beta [11.4, 11.3, 11.2, 11.2, 11.2]  PAE 1.6/1.4  pLDDT 94.5
+   389 x C9    cp 0.00  CA/C1' [7.5, 7.4, 7.5, 7.4, 7.5]  pseudo-beta [10.9, 10.8, 10.8, 10.8, 10.8]  PAE 1.2/1.2  pLDDT 98.8
+   390 x C8    cp 1.00  CA/C1' [8.9, 8.8, 8.9, 8.8, 8.8]  pseudo-beta [7.0, 6.9, 6.9, 6.8, 6.9]  PAE 1.2/1.2  pLDDT 98.2
+   404 x C8    cp 0.00  CA/C1' [6.6, 6.6, 6.5, 6.5, 6.5]  pseudo-beta [12.1, 12.0, 12.0, 12.0, 11.9]  PAE 2.2/1.4  pLDDT 98.1
+   381 x B7    cp 0.00  CA/C1' [7.0, 6.9, 6.8, 7.0, 6.8]  pseudo-beta [11.7, 11.6, 11.6, 11.7, 11.6]  PAE 1.2/1.3  pLDDT 98.6
+   386 x C7    cp 1.00  CA/C1' [9.6, 9.7, 9.8, 9.7, 9.8]  pseudo-beta [7.5, 7.4, 7.6, 7.5, 7.6]  PAE 1.2/1.2  pLDDT 97.0
+borderline pairs (0.05 < cp < 0.95), pseudo-beta distances:
+     5 x C8    cp 0.06  pseudo-beta [50.7, 47.9, 79.4, 23.2, 51.4]  CA/C1' [50.3, 49.9, 74.9, 24.3, 58.0]
+   384 x B6    cp 0.26  pseudo-beta [8.0, 8.0, 7.9, 8.0, 7.9]  CA/C1' [8.7, 8.6, 8.6, 8.5, 8.6]
+   384 x B7    cp 0.90  pseudo-beta [7.7, 7.7, 7.7, 7.8, 7.7]  CA/C1' [7.3, 7.3, 7.2, 7.3, 7.2]
+   387 x B7    cp 0.91  pseudo-beta [7.7, 7.7, 7.6, 7.7, 7.7]  CA/C1' [11.6, 11.6, 11.5, 11.6, 11.5]
+   387 x B8    cp 0.69  pseudo-beta [7.9, 7.9, 7.9, 7.9, 7.9]  CA/C1' [12.7, 12.8, 12.6, 12.7, 12.6]
+   387 x C9    cp 0.14  pseudo-beta [8.1, 8.0, 8.1, 8.0, 8.1]  CA/C1' [8.9, 8.7, 8.9, 8.8, 8.9]
+   387 x C10   cp 0.91  pseudo-beta [7.7, 7.7, 7.7, 7.7, 7.7]  CA/C1' [10.5, 10.5, 10.5, 10.5, 10.6]
+   390 x C10   cp 0.89  pseudo-beta [7.9, 8.0, 7.8, 7.9, 7.9]  CA/C1' [7.5, 7.5, 7.4, 7.4, 7.5]
+   421 x C18   cp 0.06  pseudo-beta [10.9, 10.4, 11.9, 9.3, 10.0]  CA/C1' [11.6, 11.5, 12.9, 9.9, 10.8]
+   423 x C18   cp 0.06  pseudo-beta [9.4, 8.2, 8.0, 9.1, 9.9]  CA/C1' [7.7, 6.9, 8.6, 5.3, 7.6]
+
+all-atom interface (any heavy atom <= 4 A from DNA, model_0): 18 residues
+   [307, 311, 337, 340, 341, 342, 360, 364, 380, 383, 386, 387, 390, 397, 404, 406, 420, 423]
+  touching in all 5 samples: 16; called by cp>0.5: 5, all touching: False
+  AUC of the cp profile against 4 A contacts: 0.683
+
+written: results/results_HW5.json and fig1-fig4
